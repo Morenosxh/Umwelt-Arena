@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-accent: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Brand Colors */
+  --color-brand-primary: #5FAF2D;
+  --color-brand-secondary: #8BC34A;
+  --color-brand-bg: #F5F7F5;
+  --color-brand-text-dark: #1F2933;
+  --color-brand-text-light: #6B7280;
+
+  /* Hero: Wasser */
+  --color-water-primary: #38BDF8;
+  --color-water-secondary: #67E8F9;
+  --color-water-accent: #E0F7FA;
+  --color-water-highlight: #0EA5E9;
+
+  /* Hero: Luft */
+  --color-air-primary: #60A5FA;
+  --color-air-secondary: #A5B4FC;
+  --color-air-accent: #E0E7FF;
+  --color-air-highlight: #3B82F6;
+
+  /* Hero: Boden */
+  --color-earth-primary: #8B5E3C;
+  --color-earth-secondary: #4ADE80;
+  --color-earth-accent: #F3F4F6;
+  --color-earth-highlight: #166534;
+
+  /* Hero: Licht */
+  --color-light-primary: #FACC15;
+  --color-light-secondary: #FDBA74;
+  --color-light-accent: #FFFFFF;
+  --color-light-highlight: #22D3EE;
+  --color-light-bg-dark: #0F172A;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-brand-bg text-brand-text-dark antialiased overflow-x-hidden;
+  }
+}
+
+.glass {
+  @apply bg-white/10 backdrop-blur-md border border-white/20;
+}
+
+.glow-light {
+  box-shadow: 0 0 20px rgba(250, 204, 21, 0.3);
+}
+
+.glow-air {
+  box-shadow: 0 0 20px rgba(96, 165, 250, 0.3);
+}
+
+.swiss-grid {
+  background-image: radial-gradient(#d1d5db 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.tracking-tighter-px {
+  letter-spacing: -0.05em;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}

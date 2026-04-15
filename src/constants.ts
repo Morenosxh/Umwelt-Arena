@@ -1,0 +1,166 @@
+import { Hero, Exhibit } from './types';
+
+export const HEROES: Hero[] = [
+  {
+    id: 'water',
+    name: 'Wasser',
+    audience: 'Kinder',
+    concept: 'Spielerisches Entdecken, Neugier, emotionales Lernen',
+    primaryColor: '#38BDF8',
+    secondaryColor: '#67E8F9',
+    tone: 'freundlich, einfach, emotional, ermutigend',
+    uiInfluence: 'abgerundete Buttons, sanfte Übergänge, spielerische Mikro-Interaktionen',
+  },
+  {
+    id: 'air',
+    name: 'Luft',
+    audience: 'Teenager',
+    concept: 'Freiheit, Bewegung, Identität, Erkundung',
+    primaryColor: '#60A5FA',
+    secondaryColor: '#A5B4FC',
+    tone: 'selbstbewusst, modern, leicht rebellisch, inspirierend',
+    uiInfluence: 'leichte Layouts, bewegungsorientierte Übergänge, Swipe-Interaktionen',
+  },
+  {
+    id: 'earth',
+    name: 'Boden',
+    audience: 'Erwachsene',
+    concept: 'Stabilität, Relevanz, Praxisbezug',
+    primaryColor: '#8B5E3C',
+    secondaryColor: '#4ADE80',
+    tone: 'klar, vertrauenswürdig, praktisch, lösungsorientiert',
+    uiInfluence: 'strukturierte Layouts, klare Hierarchie, praktische Informationsblöcke',
+  },
+  {
+    id: 'light',
+    name: 'Licht',
+    audience: 'Experten',
+    concept: 'Wissen, Networking, Zukunftsdenken',
+    primaryColor: '#FACC15',
+    secondaryColor: '#FDBA74',
+    tone: 'intelligent, visionär, präzise',
+    uiInfluence: 'minimalistisches, elegantes UI, Datenvisualisierung, geschichtete Inhalte',
+  },
+];
+
+export const EXHIBITS: Exhibit[] = [
+  {
+    id: 'ex-1',
+    title: 'Solarstrom-Dach',
+    description: 'Entdecke, wie die Sonne die gesamte Arena mit Energie versorgt.',
+    floor: 3,
+    category: 'energy',
+    heroContent: {
+      water: 'Die Sonne ist wie eine riesige Batterie am Himmel! Schau mal, wie sie das Licht einfängt, um Zauberstrom zu machen.',
+      air: 'Nutze die ultimative erneuerbare Energie. Check aus, wie dieses massive Solarfeld die Zukunft antreibt.',
+      earth: 'Ein praktischer Blick auf Energieunabhängigkeit. Dieses Dach deckt 100% unseres Betriebsbedarfs.',
+      light: 'Fortschrittliche Photovoltaik-Integration. Analyse der Effizienz und Speicherkapazität des Arena-Netzes.',
+    },
+    challenge: {
+      water: { type: 'game', title: 'Sonnenstrahlen fangen', description: 'Tippe auf die fallenden Sonnenstrahlen, um die Batterie zu füllen!', points: 10 },
+      air: { type: 'quiz', title: 'Solar-IQ', description: 'Kannst du raten, wie viele Häuser dieses Dach versorgen könnte?', points: 15 },
+      earth: { type: 'action', title: 'Heim-Check', description: 'Berechne dein Solar-Potenzial zu Hause in 3 Schritten.', points: 20 },
+      light: { type: 'insight', title: 'Netzdynamik', description: 'Deep Dive in Lastmanagement und Batteriespeicherung.', points: 25 },
+    },
+  },
+  {
+    id: 'ex-2',
+    title: 'Mobilitäts-Parcours',
+    description: 'Teste die Fortbewegung der Zukunft.',
+    floor: 0,
+    category: 'mobility',
+    heroContent: {
+      water: 'Vroom vroom! Probier die lustigen Velos aus und sieh, wie sie ohne stinkigen Rauch fahren.',
+      air: 'Freiheit auf Rädern. Entdecke Elektro-Mobilität, die so gut aussieht, wie sie fährt.',
+      earth: 'Nachhaltige Pendlerlösungen. Realitätsnaher Test von E-Bikes und kleinen Elektrofahrzeugen.',
+      light: 'Die Zukunft der urbanen Logistik. Effizienzmetriken von Mikromobilität vs. traditionellem Transport.',
+    },
+    challenge: {
+      water: { type: 'game', title: 'Der saubere Flitzer', description: 'Steuere das Elektroauto durch das Labyrinth!', points: 10 },
+      air: { type: 'action', title: 'Testfahrt', description: 'Absolviere eine Runde auf dem Parcours und logge deine Zeit.', points: 15 },
+      earth: { type: 'action', title: 'Pendler-Rechner', description: 'Vergleiche deine aktuellen Pendlerkosten mit einem E-Bike.', points: 20 },
+      light: { type: 'insight', title: 'Batterie-Tech', description: 'Analyse der Lebenszyklus-Auswirkungen von Lithium-Ionen-Batterien.', points: 25 },
+    },
+  },
+  {
+    id: 'ex-3',
+    title: 'Biodiversitäts-Garten',
+    description: 'Erfahre, wie wichtig Vielfalt für unsere Natur ist.',
+    floor: 1,
+    category: 'nature',
+    heroContent: {
+      water: 'Schau mal, wie viele bunte Blumen und fleissige Bienen hier wohnen! Natur ist wie ein grosses Team.',
+      air: 'Ein Ökosystem in Balance. Entdecke, wie Pflanzen die Luft reinigen und Lebensraum schaffen.',
+      earth: 'Praktischer Naturschutz. Lerne, wie du deinen eigenen Balkon in ein Insektenparadies verwandelst.',
+      light: 'Ökologische Vernetzung. Analyse der Korrelation zwischen Pflanzenvielfalt und lokaler Resilienz.',
+    },
+    challenge: {
+      water: { type: 'game', title: 'Blumen-Suche', description: 'Finde 5 verschiedene Blumenfarben im Garten!', points: 10 },
+      air: { type: 'action', title: 'Natur-Foto', description: 'Mache ein Foto von deinem Lieblings-Insekt.', points: 15 },
+      earth: { type: 'action', title: 'Pflanz-Plan', description: 'Erstelle eine Liste mit 3 heimischen Pflanzen für zu Hause.', points: 20 },
+      light: { type: 'insight', title: 'Bestäubungs-Daten', description: 'Studie über den wirtschaftlichen Wert der Bestäubung durch Wildbienen.', points: 25 },
+    },
+  },
+  {
+    id: 'ex-4',
+    title: 'Smart Home der Zukunft',
+    description: 'Wie wir morgen wohnen und Energie sparen.',
+    floor: 2,
+    category: 'tech',
+    heroContent: {
+      water: 'Ein Haus, das mitdenkt! Die Lichter gehen von alleine aus, wenn keiner da ist – wie von Geisterhand.',
+      air: 'Vernetztes Leben. Steuere dein Zuhause per Swipe und optimiere deinen ökologischen Fussabdruck.',
+      earth: 'Effizientes Wohnen. Praktische Tipps zur Heizungssteuerung und intelligenten Haushaltsgeräten.',
+      light: 'IoT & Energiemanagement. Integration von Smart Grids in private Haushalte zur Lastspitzenkappung.',
+    },
+    challenge: {
+      water: { type: 'game', title: 'Licht-Aus-Rallye', description: 'Finde alle unnötigen Stromfresser im Haus!', points: 10 },
+      air: { type: 'quiz', title: 'Smart-Check', description: 'Welches Gerät verbraucht im Standby am meisten Strom?', points: 15 },
+      earth: { type: 'action', title: 'Heiz-Optimierung', description: 'Lerne die ideale Temperatureinstellung für jeden Raum.', points: 20 },
+      light: { type: 'insight', title: 'Daten-Souveränität', description: 'Diskussion über Datenschutz vs. Effizienzgewinn in Smart Homes.', points: 25 },
+    },
+  },
+  {
+    id: 'ex-5',
+    title: 'Windenergie-Simulator',
+    description: 'Spüre die Kraft des Windes.',
+    floor: 3,
+    category: 'energy',
+    heroContent: {
+      water: 'Pust mal ganz fest! Der Wind dreht die grossen Räder und macht daraus Strom für dein Licht.',
+      air: 'Die Energie der Bewegung. Erfahre, wie Aerodynamik die Effizienz von Windkraftanlagen bestimmt.',
+      earth: 'Windkraft in der Schweiz. Ein realistischer Blick auf Standorte und Akzeptanz von Windparks.',
+      light: 'Strömungsmechanik. Analyse der Leistungsbeiwert-Kurven moderner Horizontalachser.',
+    },
+    challenge: {
+      water: { type: 'game', title: 'Windrad-Dreher', description: 'Puste in das Mikrofon, um das Windrad zu drehen!', points: 10 },
+      air: { type: 'action', title: 'Flügel-Design', description: 'Wähle das effizienteste Flügelprofil für verschiedene Windstärken.', points: 15 },
+      earth: { type: 'quiz', title: 'Standort-Wahl', description: 'Wo macht Windkraft in den Alpen am meisten Sinn?', points: 20 },
+      light: { type: 'insight', title: 'Offshore-Potenzial', description: 'Technische Herausforderungen der schwimmenden Windkraftanlagen.', points: 25 },
+    },
+  },
+];
+
+export const SUSTAINABILITY_MESSAGES = [
+  {
+    id: 'msg-1',
+    title: 'Wusstest du schon?',
+    content: 'Eine einzige Windkraftanlage kann genug Strom für über 2.000 Haushalte erzeugen. In der Schweiz nutzen wir dieses Potenzial immer mehr!',
+    date: '14.04.2026',
+    category: 'Energie',
+  },
+  {
+    id: 'msg-2',
+    title: 'Heldentat für zu Hause',
+    content: 'Wusstest du, dass das Absenken der Raumtemperatur um nur 1 Grad deine Heizkosten um bis zu 6% senken kann? Ein kleiner Schritt für dich, ein grosser für die Umwelt.',
+    date: '15.04.2026',
+    category: 'Wohnen',
+  },
+  {
+    id: 'msg-3',
+    title: 'Saisonal schmeckt besser',
+    content: 'Erdbeeren im Winter? Die Reise um die halbe Welt verbraucht viel CO2. Warte lieber auf die Schweizer Erdbeeren im Sommer – sie schmecken auch viel besser!',
+    date: '16.04.2026',
+    category: 'Ernährung',
+  },
+];

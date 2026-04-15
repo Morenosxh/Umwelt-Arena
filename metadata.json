@@ -1,0 +1,6 @@
+{
+  "name": "Umwelt Arena Hero Guide",
+  "description": "Ein personalisiertes, geführtes Erlebnis für die Umwelt Arena, mit elementaren Helden für verschiedene Zielgruppen.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
